@@ -4,7 +4,7 @@ The following rules have been identified:
 * Nodes types other than "Element" or "Text" are ignored;
 * Numbers after the slash must be interpreted depending on the position in the XML document:
   * Outside of the `<html>` node it represents the count of first level children;
-  * Inside of the `<html>` node and outside of an `<p>` node it represents the count of first level children combined with their "inner xml" blocks. This can be translated to the double cnt of first level children;
+  * Inside of the `<html>` node and outside of an `<p>` node it represents the count of first level children combined with their "inner xml" blocks. This can be translated to the double count of first level children;
   * Inside of the <html> node and inside of an `<p>` node it represents the count of first level children;
 * The number after colon is byte offset in utf8-encoded text node. If the file uses Windows formated line break (`\r\n` instead of `\n`), is must be counted as one character.
 
