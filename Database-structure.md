@@ -17,11 +17,11 @@ The start- and endpoint of the annotation are stored in the `StartContainerPath`
 
 The Pocketbook database is more complex from the first study. It seems that four tables are needed to extract the annotations. The `Books` table contains the basic metadata of the book like title and author. It has a key field `ID`, that is used in the table `Files`. In that table the storage location and name is stored. However, the actual storage location is in the fields `PathID` and `StorID` which points to the table `Paths` to the fields `ID` and `StorID` respectively. In the last table the actual filepath is stored where the books are stored.
 The `BookID` field in the table `BookObjs` is linked to the same `ID`-field in the `Books` table. The blob field `Data` in that table contains the reference to the annotation. The blob has an internal structure with the following fields:
-* anchor - seems to give an indication which file it is, but a file is not always given
-* bgn - specifies the begin of the marking, however the format is different than for Kobo and Sony.
-* end - specifies the end of the marking, again the format is different
-* lastno - ??
-* pageno - ??
-* text - The actual marked text
+* `anchor` - seems to give an indication which file it is, but a file is not always given
+* `bgn` - specifies the begin of the marking, however the format is different than for Kobo and Sony.
+* `end` - specifies the end of the marking, again the format is different
+* `lastno` - ??
+* `pageno` - ??
+* `text` - The actual marked text
 
 More research with actual files are required to find out the actual format of the marking.
