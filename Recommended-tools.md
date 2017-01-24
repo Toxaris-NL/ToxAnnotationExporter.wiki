@@ -9,3 +9,7 @@ It can create an small size image (I recommend something like 64MB) and formatte
 
 This program can mount the image created earlier. It can be found here: http://www.ltr-data.se/opencode.html/
 There are several programs out there that can mount image files, but this one has a very useful feature. It can be mounted as a removable drive, making it resemble an USB drive and thus detectable by the application.
+
+## DB Browser for SQLite
+
+This program can easily be used to study the databases. It can be found here: http://sqlitebrowser.org/
