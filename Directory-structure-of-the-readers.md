@@ -37,7 +37,7 @@ Root level
 | |-\ <books> <--- here are the books of the author
 ```
 
-Now, for the Kobo bought books have a number (I think the UUID) as a name without the .epub extension. At the moment the program cannot read them yet.
+Now, for the Kobo bought books (kepub) have a number (I think the UUID) as a name without the .epub extension. At the moment the program cannot read them yet.
 
 ## Directory structure of the Pocketbook
 
